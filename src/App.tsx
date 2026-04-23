@@ -73,7 +73,7 @@ export default function App() {
         {/* Hero Section */}
         <div className="text-center mb-12">
           <h1 className="heading-bold text-3xl sm:text-4xl md:text-6xl text-slate-800 leading-[1.15] mb-8">
-            <span className="text-[#0ea5e9]">+500 Atividades</span> que Fazem Seus Alunos Escreverem com <br className="hidden md:block" />
+            <span className="text-[#0ea5e9]">+500 Atividades Dinâmicas</span> que Fazem Seus Alunos Escreverem com <br className="hidden md:block" />
             <span className="text-[#0ea5e9]">Clareza</span> e <span className="text-[#0ea5e9]">Pontuação de Verdade</span>
           </h1>
 
